@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Yasir. Turning ideas into technology that makes life easier." width="100%">
+  <img src="./banner.svg" alt="Hi, I'm Yasir. Turning ideas into technology that makes life easier." width="100%">
 </p>
  
 <p align="center">
